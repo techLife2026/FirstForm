@@ -1,144 +1,158 @@
-// import React from 'react'
 
 import { LiaShippingFastSolid } from "react-icons/lia";
-import { MdOutlineGppGood, MdOutlineSupportAgent } from "react-icons/md";
+import {
+  MdOutlineGppGood,
+  MdOutlineSupportAgent,
+} from "react-icons/md";
 import { VscTerminalSecure } from "react-icons/vsc";
-import profi from "../../assets/IMG/pexels-victor-oluwayoju-1869509-35216995.jpg"
 import { GoStarFill } from "react-icons/go";
-import prof from "../../assets/IMG/pexels-hillary-disantos-1557063-4168696.jpg"
-import pro from "../../assets/IMG/pexels-joshua-hansome-adroit-440714140-34592823.jpg"
 
 
 const Testimony = () => {
+  const services = [
+    {
+      title: "Genuine Products",
+      description: "100% original and brand new",
+      icon: <MdOutlineGppGood />,
+    },
+    {
+      title: "Secure payment",
+      description: "Multiple payment options",
+      icon: <VscTerminalSecure />,
+    },
+    {
+      title: "Fast & Relable delivery",
+      description: "Get your order on time",
+      icon: <LiaShippingFastSolid />,
+    },
+    {
+      title: "24/7 Customer Support",
+      description: "We're here to help",
+      icon: <MdOutlineSupportAgent />,
+    },
+  ];
+
+const testimonials = [
+  {
+    name: "Tunda A.",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300",
+    review: "Great service and authentic products. My iPhone arrived in perfect condition!",
+  },
+  {
+    name: "Blessing O.",
+    image: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=300",
+    review: "The laptop I bought is exactly as described. Fast delivery too!",
+  },
+  {
+    name: "Joshua H.",
+    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300",
+    review: "Best prices and excellent customer support. Highly recommended!",
+  },
+];
+
   return (
-    <div>
-      <div className=" w-full min-h-screen lg:mt-0 mt-10   flex justify-center items-center ">
-        <div className=" w-[90%]  h-[90%] lg:w-[90%] md:w-[99%] flex flex-col justify-center items-center gap-7    ">
-          <div className=" first w-full flex flex-col gap-4 items-center justify-center ">
-            <div className=" flex flex-col gap-4 lg:text-left md:text-left text-center w-full ">
-              <h1 className=" text-[#000014] text-2xl md:w-3xl lg:text-5xl font-bold ">
-                Why Choose Us?
-              </h1>
-              <p className="text-blue-500   text-[20px] lg:text-[27px] md:text[20px] ">
-                We make tech shopping simple, safe and enjoyable
-              </p>
-            </div>
-            <div className="mom w-full flex flex-col lg:flex-row md:flex-row gap-11 lg:gap-4 md:gap-7">
-              <div className=" w-89 [box-shadow:0_0_4px_gray] h-28  rounded-2xl flex gap-5 items-center flex-row ">
-                <div className="text-6xl text-blue-600">
-                  <MdOutlineGppGood />
-                </div>
-                <div>
-                  <h3 className=" font-medium text-[17px] ">
-                    Genuine Products
-                  </h3>
-                  <p>100% original and brand new</p>
-                </div>
-              </div>
+    <section className="w-full min-h-screen flex justify-center items-center py-12 md:py-16">
 
-              <div className=" w-89 [box-shadow:0_0_4px_gray] h-28      rounded-2xl flex gap-5 items-center flex-row ">
-                <div className="text-6xl text-blue-600 pl-2">
-                  <VscTerminalSecure />
-                </div>
-                <div>
-                  <h3 className=" font-medium text-[17px] ">Secure payment</h3>
-                  <p>Multiple payment options</p>
-                </div>
-              </div>
+      <div className="w-[90%] max-w-7xl flex flex-col gap-12">
 
-              <div className=" w-89 [box-shadow:0_0_4px_gray] h-28      rounded-2xl flex gap-5 items-center flex-row ">
-                <div className="text-6xl text-blue-600 pl-2">
-                  <LiaShippingFastSolid />
-                </div>
-                <div>
-                  <h3 className=" font-medium text-[17px] ">
-                    Fast & Relable delivery
-                  </h3>
-                  <p>Get your order on time</p>
-                </div>
-              </div>
+        {/* Why Choose Us */}
+        <div className="w-full flex flex-col gap-7">
 
-              <div className=" w-89 [box-shadow:0_0_4px_gray] h-28      rounded-2xl flex gap-5 items-center flex-row ">
-                <div className="text-6xl text-blue-600 pl-2">
-                  <MdOutlineSupportAgent />
-                </div>
-                <div>
-                  <h3 className=" font-medium text-[17px] ">
-                    24/7 Customer Support
-                  </h3>
-                  <p>We're here to help</p>
-                </div>
-              </div>
-            </div>
+          <div className="flex flex-col gap-3 text-center md:text-left">
+            <h1 className="text-[#000014] text-3xl sm:text-4xl lg:text-5xl font-bold">
+              Why Choose Us?
+            </h1>
+
+            <p className="text-blue-500 text-base sm:text-xl lg:text-2xl">
+              We make tech shopping simple, safe and enjoyable
+            </p>
           </div>
-          <div className="second w-full flex flex-col justify-center items-center gap-5 pb-3 md:pb-0 lg:pb-0 ">
-            <div className=" flex flex-col gap-4 lg:text-left md:text-left text-center w-full ">
-              <h1 className=" text-[#000014] text-2xl md:w-3xl lg:text-5xl font-bold ">
-                What Our Customers Say
-              </h1>
-              <p className="text-blue-500  text-[20px] lg:text-[27px] md:text[20px] ">
-                Real poeple, Real experiences.
-              </p>
-            </div>
-            <div className="mon w-full flex flex-col lg:flex-row md:flex-row gap-11 lg:gap-9 md:gap-7">
-              <div className=" w-90 md:w-100 lg:w-120 [box-shadow:0_0_3px] shadow-[#b8b6b6] h-42 md:40 lg:h-37      rounded-2xl flex gap-5 items-center flex-row ">
-                <div className=" flex flex-col gap-2 text-6xl text-blue-600 pl-2">
-               <img src={profi} className=" w-32 h-24 lg:w-30 lg:h-26 rounded-4xl " alt="" />
-                  
-                </div>
-                <div>
-                            <div className=" flex items-center gap-1 text-yellow-500 text-[12px] md:text-[14px] lg:text-[16px]">
-                               <p className="text-black font-medium text-[14px] md:text-[16px] lg:text-2xl">Tunda A.</p>
-                                <GoStarFill />
-                                <GoStarFill />
-                                <GoStarFill />
-                                <GoStarFill />
-                                <GoStarFill />
-                            </div>
-                  <p className="pr-2">"Great service and authentic products. My iPhone arrived in perfect condition!"</p>
-                </div>
-              </div>
-                    <div className="  w-90 md:w-100 lg:w-120 [box-shadow:0_0_3px] shadow-[#b8b6b6] h-42 md:40 lg:h-37     rounded-2xl flex gap-5 items-center flex-row ">
-                <div className=" flex flex-col gap-2 text-6xl text-blue-600 pl-2">
-               <img src={prof} className=" w-23 lg:w-23 rounded-4xl " alt="" />
-                  
-                </div>
-                <div>
-                            <div className=" flex items-center gap-1 text-yellow-500 text-[12px] md:text-[14px] lg:text-[16px]">
-                               <p className="text-black font-medium text-[14px] md:text-[16px] lg:text-2xl">Blessing O.</p>
-                                <GoStarFill />
-                                <GoStarFill />
-                                <GoStarFill />
-                                <GoStarFill />
-                                <GoStarFill />
-                            </div>
-                  <p>"The laptop I bought is exactly as described. Fast delivery too!"</p>
-                </div>
-              </div>
-          
-                              <div className=" w-90 md:w-100 lg:w-120 [box-shadow:0_0_3px] shadow-[#b8b6b6] h-42 md:40 lg:h-37    rounded-2xl flex gap-5 items-center flex-row ">
-                <div className=" flex flex-col gap-2 text-6xl text-blue-600 pl-2">
-               <img src={pro} className=" w-27 lg:w-27 lg:h-28 rounded-4xl " alt="" />
-                  
-                </div>
-                <div>
-                            <div className=" flex items-center gap-1 text-yellow-500 text-[12px] md:text-[14px] lg:text-[16px]">
-                               <p className="text-black font-medium text-[14px] md:text-[16px] lg:text-2xl">Joshua H.</p>
-                                <GoStarFill />
-                                <GoStarFill />
-                                <GoStarFill />
-                                <GoStarFill />
-                                <GoStarFill />
-                            </div>
-                  <p>"Best prices and excellent customer support. Highly recommended!"</p>
-                </div>
-              </div>
 
-            </div>
+          {/* Service Cards */}
+          <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+            {services.map((service) => (
+              <div
+                key={service.title}
+                className="w-full min-h-[115px] p-4 rounded-2xl flex items-center gap-4 [box-shadow:0_0_4px_gray]"
+              >
+                <div className="text-5xl sm:text-6xl text-blue-600 shrink-0">
+                  {service.icon}
+                </div>
+
+                <div className="flex flex-col gap-1">
+                  <h3 className="font-medium text-base sm:text-lg text-[#000014]">
+                    {service.title}
+                  </h3>
+
+                  <p className="text-sm sm:text-base text-gray-600">
+                    {service.description}
+                  </p>
+                </div>
+              </div>
+            ))}
+
           </div>
         </div>
+
+        {/* Customer Testimonials */}
+        <div className="w-full flex flex-col gap-7">
+
+          <div className="flex flex-col gap-3 text-center md:text-left">
+            <h1 className="text-[#000014] text-3xl sm:text-4xl lg:text-5xl font-bold">
+              What Our Customers Say
+            </h1>
+
+            <p className="text-blue-500 text-base sm:text-xl lg:text-2xl">
+              Real poeple, Real experiences.
+            </p>
+          </div>
+
+          {/* Testimonial Cards */}
+          <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            {testimonials.map((customer) => (
+              <div
+                key={customer.name}
+                className="w-full min-h-[170px] p-4 rounded-2xl flex items-center gap-4 [box-shadow:0_0_3px_#b8b6b6]"
+              >
+                {/* Customer Image */}
+                <div className="shrink-0">
+                  <img
+                    src={customer.image}
+                    alt={customer.name}
+                    className="w-20 h-20 sm:w-24 sm:h-24 rounded-full object-cover"
+                  />
+                </div>
+
+                {/* Customer Review */}
+                <div className="flex flex-col gap-3 min-w-0">
+
+                  <div className="flex flex-wrap items-center gap-1">
+                    <p className="text-black font-medium text-base sm:text-lg">
+                      {customer.name}
+                    </p>
+
+                    <div className="flex items-center text-yellow-500 text-sm">
+                      {Array.from({ length: 5 }).map((_, index) => (
+                        <GoStarFill key={index} />
+                      ))}
+                    </div>
+                  </div>
+
+                  <p className="text-sm sm:text-base text-[#000014] leading-relaxed">
+                    "{customer.review}"
+                  </p>
+
+                </div>
+              </div>
+            ))}
+
+          </div>
+        </div>
+
       </div>
-    </div>
+    </section>
   );
 };
 

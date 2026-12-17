@@ -1,28 +1,49 @@
-// import React from 'react'
+
 import { CgArrowRight } from "react-icons/cg";
-import big from "../../assets/IMG/allbig.png"
+import big from "../../assets/IMG/allbig.png";
 import { NavLink } from "react-router-dom";
 
-
-
 const Deal = () => {
-  return <div className="  w-full min-h-[50vh] bg-[#E9F4FD]  flex justify-center items-center ">
-    <div className=" w-[90%] h-[90%] md:w-[99%] lg:w-[90%] flex flex-col-reverse gap-7 lg:flex-row md:flex-row justify-between items-center ">
-      <div className=" flex-col flex justify-center items-center md:items-start lg:items-start gap-3">
-        <p className=" text-[20px] lg:text-[24px] font-medium text-blue-500 ">Upgrade Your Tech</p>
-        <h1 className=" font-bold text-2xl lg:text-5xl text-center lg:text-left md:text-left ">Big Deals. Bigger Savings.</h1>
-        <p className="text-blue-500 text-[14px] text-center lg:text-left md:text-left ">prices on phones, laptops and accessories.</p>
-        <NavLink to="/shop">
-        <button className=" h-10 lg:h-14 flex items-center w-[90%] lg:w-54 justify-center gap-7.5 bg-[black] lg:p-5 rounded-4xl lg:pl-10 lg:mb-8 lg:pr-10 cursor-pointer  text-white font-medium">
-              <p>  Shop Deals </p><CgArrowRight className=" text-white text-2xl"/>
-              </button>
-              </NavLink>
-</div>
-      <div>
-        <img src={big} alt="" />
+  return (
+    <section className="w-full min-h-[50vh] py-12 bg-[#E9F4FD] flex justify-center items-center">
+      <div className="w-[90%] max-w-7xl flex flex-col-reverse md:flex-row justify-between items-center gap-8">
+
+        {/* Text */}
+        <div className="w-full md:w-1/2 flex flex-col justify-center items-center md:items-start gap-4">
+
+          <p className="text-xl lg:text-2xl font-medium text-blue-500">
+            Upgrade Your Tech
+          </p>
+
+          <h1 className="font-bold text-3xl sm:text-4xl lg:text-5xl text-center md:text-left">
+            Big Deals. Bigger Savings.
+          </h1>
+
+          <p className="text-blue-500 text-sm sm:text-base text-center md:text-left">
+            Prices on phones, laptops and accessories.
+          </p>
+
+          <NavLink to="/shop">
+            <button className="h-12 lg:h-14 flex items-center px-8 justify-center gap-4 bg-black rounded-full cursor-pointer text-white font-medium transition-all duration-300 hover:bg-blue-800 hover:scale-105">
+              <span>Shop Deals</span>
+              <CgArrowRight className="text-white text-2xl" />
+            </button>
+          </NavLink>
+
+        </div>
+
+        {/* Image */}
+        <div className="w-full md:w-1/2 flex justify-center">
+          <img
+            src={big}
+            className="w-full max-w-[450px] lg:max-w-full object-contain"
+            alt="Big deals on gadgets"
+          />
+        </div>
+
       </div>
-    </div>
-  </div>;
+    </section>
+  );
 };
 
 export default Deal;

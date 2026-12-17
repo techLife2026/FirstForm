@@ -1,79 +1,98 @@
-import  { useState } from 'react'
-// import { useState } from "react"
-import dam from "../../assets/IMG/AJdf4-removebg-preview.png"
-import { MdCancel, MdOutlineMenu } from 'react-icons/md'
-import { NavLink } from 'react-router-dom'
+
+import { useState } from "react";
+import dam from "../../assets/IMG/AJdf4-removebg-preview.png";
+import { MdCancel, MdOutlineMenu } from "react-icons/md";
+import { NavLink } from "react-router-dom";
 
 const Header = () => {
-    const [show, setShow] = useState<boolean | null>(null)
+  const [show, setShow] = useState(false);
 
-    const  dropdown= () =>{
-        setShow(!show)
-    }
+  const dropdown = () => {
+    setShow(!show);
+  };
+
+  const closeMenu = () => {
+    setShow(false);
+  };
+
+  const linkStyle = ({ isActive }: { isActive: boolean }) =>
+    `transition-all duration-300 hover:text-cyan-400 ${
+      isActive ? "text-cyan-400" : "text-white"
+    }`;
+
   return (
-    
-    <div className=" w-full h-23 bg-[#061325] z-50 flex justify-center items-center  fixed ">
-        <div className=" lg:w-[90%] w-[90%] flex justify-between items-center ">
-        <div className="">
-        <img src={dam} className="lg:w-55 w-34 md:w-40  "  alt="" />
-        </div>
-        <div className=" hidden lg:flex items-center gap-10 text-white font-medium text-2xl">
-             <NavLink to="/">
-                 <h4>Home</h4>
-                </NavLink>  
-      
-           <NavLink to="/about">
-               <h4>About</h4>
-                </NavLink>  
-             <NavLink to="/shop">
-               <h4>Product</h4>
-                </NavLink>  
-                <NavLink to="/contact">
-               <h4>Contact</h4>
-                </NavLink>  
-     
-        
-        </div>
-        <div className='lg:hidden'>
-        {
-            show ?(
-                <div className='text-[30px] text-white  flex flex-col' onClick={dropdown}>
-                     <MdCancel />
-                </div>
-            ):
-            (
-                <div className='text-[30px] text-white' onClick={dropdown}>
-                    <MdOutlineMenu/>
+    <header className="fixed top-0 z-50 flex h-20 w-full items-center justify-center bg-[#061325] shadow-lg">
 
-                </div>
-            )
-        }
-        {
-            show ?(
-                <div className=' w-full h-70 absolute right-0 top-17 text-2xl bg-amber-900 flex  text-white flex-col gap-5 p-5'>
+      <div className="flex w-[90%] max-w-7xl items-center justify-between">
 
-                <NavLink to="/">
-                 <h4>Home</h4>
-                </NavLink>  
-             <NavLink to="/about">
-               <h4>About</h4>
-                </NavLink> 
-                 <NavLink to="/shop">
-               <h4>Product</h4>
-                </NavLink>   
-             <NavLink to="/contact">
-               <h4>Contact</h4>
-                </NavLink>  
-     
-                </div>
-            )
-            :
-            null
-        }
-        </div>
-        </div>
-    </div>
-  )
-}
+        {/* Logo */}
+        <NavLink to="/" onClick={closeMenu}>
+          <img
+            src={dam}
+            alt="Damilola Stores logo"
+            className="w-32 object-contain transition-transform duration-300 hover:scale-105 sm:w-40 lg:w-52"
+          />
+        </NavLink>
 
-export default Header
+        {/* Desktop Navigation */}
+        <nav className="hidden items-center gap-8 text-lg font-medium text-white lg:flex xl:gap-12 xl:text-xl">
+          <NavLink to="/" className={linkStyle}>
+            Home
+          </NavLink>
+
+          <NavLink to="/about" className={linkStyle}>
+            About
+          </NavLink>
+
+          <NavLink to="/shop" className={linkStyle}>
+            Product
+          </NavLink>
+
+          <NavLink to="/contact" className={linkStyle}>
+            Contact
+          </NavLink>
+        </nav>
+
+        {/* Mobile Menu Button */}
+        <button
+          onClick={dropdown}
+          aria-label={show ? "Close menu" : "Open menu"}
+          aria-expanded={show}
+          className="rounded-lg p-2 text-3xl text-white transition-colors duration-300 hover:bg-white/10 hover:text-cyan-400 lg:hidden"
+        >
+          {show ? <MdCancel /> : <MdOutlineMenu />}
+        </button>
+      </div>
+
+      {/* Mobile Navigation */}
+      <div
+        className={`absolute left-0 top-full w-full overflow-hidden bg-[#061325] shadow-xl transition-all duration-300 ease-in-out lg:hidden ${
+          show
+            ? "max-h-80 border-t border-white/10 opacity-100"
+            : "max-h-0 opacity-0"
+        }`}
+      >
+        <nav className="flex flex-col gap-5 px-[5%] py-6 text-lg font-medium">
+          <NavLink to="/" onClick={closeMenu} className={linkStyle}>
+            Home
+          </NavLink>
+
+          <NavLink to="/about" onClick={closeMenu} className={linkStyle}>
+            About
+          </NavLink>
+
+          <NavLink to="/shop" onClick={closeMenu} className={linkStyle}>
+            Product
+          </NavLink>
+
+          <NavLink to="/contact" onClick={closeMenu} className={linkStyle}>
+            Contact
+          </NavLink>
+        </nav>
+      </div>
+
+    </header>
+  );
+};
+
+export default Header;
