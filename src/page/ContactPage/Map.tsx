@@ -91,7 +91,7 @@ const Map = () => {
                   Call Us
                 </h2>
                 <p className="text-sm sm:text-base lg:text-lg text-[#000000a9]">
-                  +234 801 234 2930
+                  +234 806 154 0653
                 </p>
                 <p className="text-sm sm:text-base text-[#000000a9]">
                   Mon - Sat, 8AM - 8PM
