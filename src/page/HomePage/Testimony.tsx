@@ -74,7 +74,7 @@ const testimonials = [
             {services.map((service) => (
               <div
                 key={service.title}
-                className="w-full min-h-[115px] p-4 rounded-2xl flex items-center gap-4 [box-shadow:0_0_4px_gray]"
+                className="w-full min-h-28.75 p-4 rounded-2xl flex items-center gap-4 [box-shadow:0_0_4px_gray]"
               >
                 <div className="text-5xl sm:text-6xl text-blue-600 shrink-0">
                   {service.icon}
@@ -114,7 +114,7 @@ const testimonials = [
             {testimonials.map((customer) => (
               <div
                 key={customer.name}
-                className="w-full min-h-[170px] p-4 rounded-2xl flex items-center gap-4 [box-shadow:0_0_3px_#b8b6b6]"
+                className="w-full min-h-42.5 p-4 rounded-2xl flex items-center gap-4 [box-shadow:0_0_3px_#b8b6b6]"
               >
                 {/* Customer Image */}
                 <div className="shrink-0">

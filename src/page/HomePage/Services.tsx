@@ -64,7 +64,7 @@ const Services = () => {
           {categories.map((category) => (
             <div
               key={category.title}
-              className="w-full min-h-[340px] lg:min-h-[380px] bg-[#F4F5F7] rounded-2xl flex flex-col justify-center items-center gap-5 py-6 px-4 transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
+              className="w-full min-h-85 lg:min-h-95 bg-[#F4F5F7] rounded-2xl flex flex-col justify-center items-center gap-5 py-6 px-4 transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
             >
               {/* Image */}
               <div className="w-full h-40 flex justify-center items-center">

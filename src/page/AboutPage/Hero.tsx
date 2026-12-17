@@ -1,15 +1,12 @@
-
 import { CgArrowRight } from "react-icons/cg";
 import sec from "../../assets/IMG/Modern Gadget Showcase.png";
 
 const Hero = () => {
   return (
-    <section className="w-full min-h-screen pt-20 bg-[url('ba.png')] bg-cover bg-center flex justify-center items-center">
+    <section className="w-full min-h-screen pt-20 bg-[url('/ba.png')] bg-cover bg-center flex justify-center items-center">
       <div className="w-[90%] max-w-7xl min-h-[85vh] flex flex-col lg:flex-row justify-center lg:justify-between items-center gap-8 py-10">
-
         {/* Left Content */}
         <div className="w-full lg:w-1/2 flex flex-col justify-center items-center lg:items-start gap-4">
-
           <p className="font-medium text-xl md:text-2xl text-[#ffffffc4]">
             About
           </p>
@@ -43,7 +40,6 @@ const Hero = () => {
             alt="Damilola Stores gadgets"
           />
         </div>
-
       </div>
     </section>
   );

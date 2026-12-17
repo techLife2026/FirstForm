@@ -36,7 +36,7 @@ const Deal = () => {
         <div className="w-full md:w-1/2 flex justify-center">
           <img
             src={big}
-            className="w-full max-w-[450px] lg:max-w-full object-contain"
+            className="w-full max-w-112.5 lg:max-w-full object-contain"
             alt="Big deals on gadgets"
           />
         </div>

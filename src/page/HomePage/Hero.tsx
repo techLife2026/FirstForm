@@ -10,7 +10,7 @@ import CookieConsent from "../../component/static/CookieConsent";
 const Hero = () => {
   return (
     <>
-      <section className="min-h-screen  w-full bg-[url('hom-dam-bg.png')] bg-center bg-cover flex justify-center items-center py-20 lg:py-0">
+      <section className="min-h-screen  w-full bg-[url('/hom-dam-bg.png')] bg-center bg-cover flex justify-center items-center py-20 lg:py-0">
 
         <div className="w-[90%] max-w-7xl flex flex-col lg:flex-row justify-center lg:justify-between items-center gap-8">
 
@@ -68,7 +68,7 @@ const Hero = () => {
           <div className="w-full lg:w-1/2 flex justify-center items-center">
             <img
               src={pho}
-              className="w-full max-w-[320px] sm:max-w-[420px] md:max-w-[500px] lg:max-w-full object-contain"
+              className="w-full max-w-[320px] sm:max-w-105 md:max-w-125 lg:max-w-full object-contain"
               alt="Phones and laptops"
             />
           </div>
